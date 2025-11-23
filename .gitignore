@@ -1,0 +1,11 @@
+# CLion
+.idea/
+cmake-build-*/
+
+# C++
+*.exe
+*.obj
+*.o
+*.out
+*.log
+*.user

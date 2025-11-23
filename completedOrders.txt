@@ -1,0 +1,6 @@
+---Completed Orders---
+Order ID: 1, Customer: ya
+Items:
+ - Fresh garden salad ($4.49)
+Status: Pending
+Total Revenue: 4.49
